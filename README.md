@@ -1,38 +1,28 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Learning Journal logo" />
-</p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="Learning Journal app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/gradient.svg?title=Learning+Journal&subtitle=A+bootcamp+student%27s+learning+blog&logo=notion&mode=dark" />
-    <img alt="Learning Journal" src="https://shieldcn.dev/header/gradient.svg?title=Learning+Journal&subtitle=A+bootcamp+student%27s+learning+blog&logo=notion&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Learning Journal</h1>
 
-<p align="center">
-  <a href="https://journal-learning.netlify.app"><img alt="Live demo" src="https://shieldcn.dev/badge/Live-Demo-22c55e.svg?variant=secondary&logo=netlify" /></a>
-  <a href="https://vitejs.dev/"><img alt="Vite" src="https://shieldcn.dev/badge/Built_with-Vite-646CFF.svg?variant=secondary&logo=vite" /></a>
-  <a href="https://github.com/thiernoyunus/learning-journal/commits"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/learning-journal.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/learning-journal/stargazers"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/learning-journal.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>A small blog about learning to code.</strong></p>
 
+<p align="center"><a href="https://journal-learning.netlify.app">Read it live</a> · Free · runs in your browser</p>
 
-A multi-page learning blog (home, about and post pages) about my move from the Frontend Developer Career Path to a coding bootcamp.
+![Learning Journal home page with a big photo of a laptop and the title "My new journey as a bootcamp student"](docs/images/home.jpg)
 
-**Live demo:** [https://journal-learning.netlify.app](https://journal-learning.netlify.app)
+## Follow the story
 
-## Getting started
+A learning blog about moving from the Frontend Developer Career Path to a coding bootcamp. The home page shows the latest posts, and each one opens as its own page.
 
-Install the dependencies and run the project:
+## Get to know the writer
 
-```
-npm install
-npm start
-```
+The **About** page says who is behind the journal.
 
-## Built with
+## Get started
 
-HTML, CSS and JavaScript, bundled with [Vite](https://vitejs.dev/).
+[Open the live site](https://journal-learning.netlify.app) in your browser. Nothing to install.
+
+## Build it yourself
+
+Run `npm install`, then `npm start`.
 
 ## Credits
 
